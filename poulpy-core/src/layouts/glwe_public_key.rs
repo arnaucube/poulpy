@@ -1,14 +1,14 @@
 use poulpy_hal::layouts::{Data, DataMut, DataRef, ReaderFrom, VecZnx, WriterTo};
 
 use crate::{
-    GetDistribution, GetDistributionMut,
     dist::Distribution,
-    layouts::{Base2K, Degree, GLWE, GLWEInfos, GLWEToMut, GLWEToRef, LWEInfos, Rank, TorusPrecision},
+    layouts::{Base2K, Degree, GLWEInfos, GLWEToMut, GLWEToRef, LWEInfos, Rank, TorusPrecision, GLWE},
+    GetDistribution, GetDistributionMut,
 };
 
 #[derive(PartialEq, Eq)]
 pub struct GLWEPublicKey<D: Data> {
-    pub(crate) key: GLWE<D>,
+    pub key: GLWE<D>,
     pub(crate) dist: Distribution,
 }
 

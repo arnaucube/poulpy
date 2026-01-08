@@ -59,7 +59,7 @@ impl GLWEInfos for GLWELayout {
 
 #[derive(PartialEq, Eq, Clone)]
 pub struct GLWE<D: Data> {
-    pub(crate) data: VecZnx<D>,
+    pub data: VecZnx<D>,
     pub(crate) base2k: Base2K,
     pub(crate) k: TorusPrecision,
 }

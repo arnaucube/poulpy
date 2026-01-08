@@ -3,11 +3,11 @@ use poulpy_hal::{
     layouts::{Backend, Data, DataMut, DataRef, Module, VecZnxDft, VecZnxDftToMut, VecZnxDftToRef, ZnxInfos},
 };
 
-use crate::layouts::{Base2K, Degree, GLWE, GLWEInfos, GLWEToRef, GetDegree, LWEInfos, Rank, TorusPrecision};
+use crate::layouts::{Base2K, Degree, GLWEInfos, GLWEToRef, GetDegree, LWEInfos, Rank, TorusPrecision, GLWE};
 
 #[derive(PartialEq, Eq)]
 pub struct GLWEPrepared<D: Data, B: Backend> {
-    pub(crate) data: VecZnxDft<D, B>,
+    pub data: VecZnxDft<D, B>,
     pub(crate) base2k: Base2K,
     pub(crate) k: TorusPrecision,
 }

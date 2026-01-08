@@ -27,4 +27,4 @@ pub use lwe_switching_key::*;
 pub use lwe_to_glwe_key::*;
 
 pub const SIGMA: f64 = 3.2;
-pub(crate) const SIGMA_BOUND: f64 = 6.0 * SIGMA;
+pub const SIGMA_BOUND: f64 = 6.0 * SIGMA;
