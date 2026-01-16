@@ -401,6 +401,9 @@ where
                 // ci_big = u * p[i]
                 let mut ci_big = self.vec_znx_idft_apply_consume(ci_dft);
 
+                // to print it run: cargo run --example encryption -- --nocapture
+                println!("DBG: ci_big before adding e: {:?}", &ci_big.data);
+
                 // ci_big = u * pk[i] + e
                 self.vec_znx_big_add_normal(base2k, &mut ci_big, 0, pk.k().into(), source_xe, SIGMA, SIGMA_BOUND);
 
